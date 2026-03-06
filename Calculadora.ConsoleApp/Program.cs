@@ -21,7 +21,7 @@ Console.Write(" 4 - Divisão");
 Console.WriteLine(" 5 - Tabuada");
 Console.WriteLine(" 6 - Histórico");
 Console.Write(" 7 - Sair");
-string operacao = Console.ReadLine().ToUpper();
+string operacao = Console.ReadLine();
 if (operacao == "7")
 break;
 
