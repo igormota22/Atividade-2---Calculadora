@@ -1,6 +1,6 @@
 #  CALCULADORA
 
-![](./docs/Calculadora.gif)
+![](./docs/Calculadora.ConsoleApp_huRq3hp0kJ.gif)
 
 ## Introdução
 
