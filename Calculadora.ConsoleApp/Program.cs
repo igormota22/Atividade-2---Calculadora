@@ -69,13 +69,28 @@ if(operacao == "5")
             continue;
 
     }
+
  Console.WriteLine("Digite o primeiro numero");
-  decimal  primeiroNumero = Convert.ToDecimal(Console.ReadLine());
+  string  stringPrimeiroNumero = Console.ReadLine();
 
 System.Console.WriteLine();
 
 Console.WriteLine("Digite o segundo numero");
-decimal segundoNumero = Convert.ToDecimal(Console.ReadLine());
+string stringSegundoNumero =  Console.ReadLine();
+
+bool primeiroNumeroVazio = String.IsNullOrEmpty(stringPrimeiroNumero);
+bool segundoNumeroVazio = String.IsNullOrEmpty(stringSegundoNumero);
+
+if (primeiroNumeroVazio == true || segundoNumeroVazio == true)
+    {
+        System.Console.WriteLine("Digite um valor valido");
+        Console.ReadKey();
+        continue;
+    }
+
+    decimal primeiroNumero = Convert.ToDecimal(stringPrimeiroNumero);
+    decimal segundoNumero = Convert.ToDecimal(stringSegundoNumero);
+
 
 string operacaoTexto = "";
 decimal resultado = 0;
